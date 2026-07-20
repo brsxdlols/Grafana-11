@@ -74,7 +74,7 @@ chown -R grafana:grafana /var/lib/grafana
 
 echo "==> Instalando Plugin Zabbix..."
 
-grafana cli \
+/usr/share/grafana/bin/grafana cli \
   --homepath "/usr/share/grafana" \
   --config "/etc/grafana/grafana.ini" \
   plugins install alexanderzobnin-zabbix-app
